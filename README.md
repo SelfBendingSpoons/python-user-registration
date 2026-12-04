@@ -28,7 +28,7 @@ A beginner Python project that simulates a basic user registration system.
 3. Run the following command:
 
 ```bash
-python user_registration.py
+python user_reg_sys.py
 ```
 
 ## Limitations
